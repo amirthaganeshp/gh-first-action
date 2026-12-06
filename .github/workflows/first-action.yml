@@ -4,7 +4,7 @@ jobs:
   first-job:
     runs-on: ubuntu-latest
     steps:
-      - name: Print Greeting!
+      - name: Print Greeting
       run: echo "Om Namo Narayanah!"
       - name: Print Thanks
       run: echo " Hare Krishna!"
